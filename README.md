@@ -14,7 +14,7 @@ Maintained fork of [minio/multipart-debug](https://github.com/minio/multipart-de
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, Diagnostic utility for tracing and troubleshooting HTTP multipart streaming uploads during large model weight ingestion.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, Diagnostic utility for tracing and troubleshooting HTTP multipart streaming uploads during large model weight ingestion.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity maintains **semantic mirrors and patched forks** to reduce dependency on upstream commercial distribution shifts.
